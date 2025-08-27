@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>OpportunityNotificationController</members>
+		<name>ApexClass</name>
+	</types>
+	<types>
+		<members>opportunityUtilityWrapper</members>
+		<name>AuraDefinitionBundle</name>
+	</types>
+	<types>
+		<members>opportunityNotifications</members>
+		<name>LightningComponentBundle</name>
+	</types>
+	<types>
+		<members>ChangeEvents_OpportunityChangeEvent</members>
+		<name>PlatformEventChannelMember</name>
+	</types>
+	<types>
+		<members>confetti</members>
+		<name>StaticResource</name>
+	</types>
+	<version>64.0</version>
+</Package>

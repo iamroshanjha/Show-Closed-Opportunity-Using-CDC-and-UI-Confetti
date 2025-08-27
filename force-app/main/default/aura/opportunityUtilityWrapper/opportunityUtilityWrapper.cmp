@@ -1,0 +1,6 @@
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+	<lightning:utilityBarAPI aura:id="utilityAPI" />
+
+    <!-- Include your LWC -->
+    <c:opportunityNotifications onopenutility="{!c.handleOpenUtility}" oncloseutility="{!c.handleCloseUtility}" />
+</aura:component>
